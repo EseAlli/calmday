@@ -1,0 +1,14 @@
+{
+  "short_name": "Calmday",
+  "name": "Calmday: a calm daily planner",
+  "description": "Say everything on your mind. Get three things to do today.",
+  "icons": [
+    { "src": "logo192.png", "type": "image/png", "sizes": "192x192", "purpose": "any maskable" },
+    { "src": "logo512.png", "type": "image/png", "sizes": "512x512", "purpose": "any maskable" }
+  ],
+  "start_url": "/calmday/today",
+  "scope": "/calmday/",
+  "display": "standalone",
+  "theme_color": "#5B8A72",
+  "background_color": "#FAF7F2"
+}
