@@ -9,6 +9,6 @@
   "start_url": "/calmday/today",
   "scope": "/calmday/",
   "display": "standalone",
-  "theme_color": "#5B8A72",
-  "background_color": "#FAF7F2"
+  "theme_color": "#E8590C",
+  "background_color": "#FEFCF9"
 }
